@@ -1,0 +1,69 @@
+{
+  "cases": [
+    {
+      "case_id": "C1",
+      "test_index": 260,
+      "question": "The question Q is asking if the person being addressed voted in the Texas primary.",
+      "answer": "I did, and I'm not telling you who. [] Thank you.",
+      "answer_words": 11,
+      "gold": "Clear Reply",
+      "pred": "Clear Non-Reply",
+      "p_pred": 0.5293,
+      "p_gold": 0.228,
+      "error_type": "明确回答→明确不回答",
+      "note": "回答先给出肯定答复，再拒绝透露细节；模型只抓住“not telling”"
+    },
+    {
+      "case_id": "C2",
+      "test_index": 150,
+      "question": "President's opinion on the Republican candidates defending waterboarding practice at the Republican debate.",
+      "answer": "That's a multiple-choice question, isn't it? [] Let me just say this: They're wrong. Waterboarding is torture. It's contrary to America's traditions. It's contrary to our ideals. That's not who we are. That's not how we operate. We don't need it in order to prosecute the war on terrorism. And we did the right thing by ending that practice.If we want to lead around the world, part of our leadership is setting a good example. And anybody who has actually read about and understands the practice of waterboarding would say that that is torture. And that's not something we do, period.Norah O'Donnell [CBS News].",
+      "answer_words": 104,
+      "gold": "Clear Reply",
+      "pred": "Ambivalent",
+      "p_pred": 0.47,
+      "p_gold": 0.2508,
+      "error_type": "明确回答→模糊回答",
+      "note": "开头反问“是不是多选题”，随后给出强硬立场；模型被开场白带偏"
+    },
+    {
+      "case_id": "C3",
+      "test_index": 119,
+      "question": "Have you spoken directly with Prime Ministers Olmert and Siniora?",
+      "answer": "Because Condi is handling those conversations, and she's doing a fine job of doing so.Yes.",
+      "answer_words": 15,
+      "gold": "Ambivalent",
+      "pred": "Clear Reply",
+      "p_pred": 0.5141,
+      "p_gold": 0.2779,
+      "error_type": "模糊回答→明确回答",
+      "note": "用“Condi 在负责”转移问题，末尾一个“Yes.”误导模型"
+    },
+    {
+      "case_id": "C4",
+      "test_index": 254,
+      "question": "Do you see a risk of triggering a wider war?",
+      "answer": "I thought you were going to ask me about the pig.",
+      "answer_words": 11,
+      "gold": "Ambivalent",
+      "pred": "Clear Non-Reply",
+      "p_pred": 0.5537,
+      "p_gold": 0.2415,
+      "error_type": "模糊回答→明确不回答",
+      "note": "用玩笑把问题岔开，没有明确拒绝，却因答非所问被判为不回答"
+    },
+    {
+      "case_id": "C5",
+      "test_index": 240,
+      "question": "The sufficiency of the Fed's half-point rate cut to stave off recession",
+      "answer": "Roger, I do not comment on the decisions made by the Fed. I will comment on Ben Bernanke; I think he's doing a fine job. The White House and the Congress are responsible for fiscal policy. The worst decision the Congress could make would be to raise taxes during this period. We don't need to raise taxes in order to fund budget priorities. We have submitted a budget that shows we can get to balance by 2012 without raising taxes, and its one of the reasons I feel so strongly about—that's why I'm not going to let the taxes be raised.Fletch [Michael Fletcher, Washington Post].",
+      "answer_words": 105,
+      "gold": "Clear Non-Reply",
+      "pred": "Ambivalent",
+      "p_pred": 0.368,
+      "p_gold": 0.2881,
+      "error_type": "明确不回答→模糊回答",
+      "note": "先说“不评论”，再转去评论伯南克；大段后续发言稀释了拒答信号"
+    }
+  ]
+}

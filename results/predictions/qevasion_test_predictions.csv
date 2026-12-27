@@ -1,0 +1,309 @@
+﻿id,url,gold,pred,p_Ambivalent,p_Clear_Non-Reply,p_Clear_Reply,correct,in_seen_url
+0,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3,Ambivalent,Clear Reply,0.3452163905299681,0.2812186966881159,0.373564912781916,0,0
+1,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-lee-myung-bak-south-korea,Ambivalent,Ambivalent,0.4399352709348695,0.2732197882575188,0.2868449408076116,1,1
+2,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,Ambivalent,Ambivalent,0.4905286774603263,0.10220857733265042,0.40726274520702316,1,0
+3,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,Ambivalent,Ambivalent,0.5013154287294243,0.17971380497095293,0.3189707662996228,1,0
+4,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3,Ambivalent,Ambivalent,0.40992199329932427,0.1918919093772826,0.3981860973233931,1,0
+5,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4,Ambivalent,Ambivalent,0.44650669164033185,0.16620691209074395,0.3872863962689242,1,0
+6,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3,Ambivalent,Clear Reply,0.3513978136965364,0.2694828687789929,0.3791193175244707,0,0
+7,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,Ambivalent,Ambivalent,0.5807673863037384,0.10458354510836218,0.3146490685878996,1,0
+8,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1133,Ambivalent,Ambivalent,0.5378450338634667,0.12538719859738834,0.3367677675391449,1,1
+9,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5,Ambivalent,Ambivalent,0.4754367294518513,0.15777451764737224,0.3667887529007764,1,0
+10,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference,Ambivalent,Ambivalent,0.49705139356611405,0.125269200396421,0.3776794060374649,1,1
+11,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0,Clear Reply,Ambivalent,0.45265963348048016,0.18234136010235663,0.36499900641716315,0,0
+12,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4,Ambivalent,Ambivalent,0.462865567522838,0.11927914947013035,0.41785528300703173,1,0
+13,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-sochi,Clear Reply,Ambivalent,0.5081418746174527,0.06759662349523791,0.4242615018873093,0,1
+14,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3,Ambivalent,Clear Reply,0.3882250925424322,0.0650456242736625,0.5467292831839053,0,0
+15,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0,Clear Reply,Ambivalent,0.6247129473159048,0.11419756664992667,0.2610894860341685,0,0
+16,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5,Ambivalent,Clear Non-Reply,0.2716714415021643,0.4857592206557049,0.24256933784213072,0,0
+17,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5,Ambivalent,Ambivalent,0.3406679217623985,0.32793344491524884,0.33139863332235264,1,0
+18,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4,Ambivalent,Ambivalent,0.5081015238099196,0.12178092107845627,0.370117555111624,1,0
+19,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5,Ambivalent,Clear Reply,0.3272150125096217,0.15113418866866163,0.5216507988217167,0,0
+20,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-ehud-olmert-israel-jerusalem,Ambivalent,Ambivalent,0.5361477891046393,0.08248715093538173,0.3813650599599788,1,1
+21,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1131,Clear Reply,Ambivalent,0.503729086453845,0.08447446974230294,0.4117964438038521,0,1
+22,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1,Ambivalent,Ambivalent,0.4648971316898773,0.18806026081233768,0.3470426074977849,1,1
+23,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-julia-e-gillard-australia-canberra,Ambivalent,Ambivalent,0.6437955230720884,0.12405714821400528,0.2321473287139062,1,1
+24,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,Ambivalent,Ambivalent,0.4439452072484639,0.16102327581770123,0.39503151693383476,1,0
+25,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada-and-president,Ambivalent,Ambivalent,0.5443316385666915,0.1874106980278262,0.2682576634054824,1,1
+26,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0,Ambivalent,Ambivalent,0.48380673345527714,0.05342612586156605,0.46276714068315694,1,0
+27,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-julia-e-gillard-australia-canberra,Ambivalent,Ambivalent,0.6506882800804523,0.12472111634002364,0.224590603579524,1,1
+28,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4,Ambivalent,Ambivalent,0.4464588843819618,0.17955317261530776,0.37398794300273036,1,0
+29,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,Clear Non-Reply,Clear Reply,0.4080010314671183,0.15306841057019263,0.4389305579626891,0,0
+30,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-lee-myung-bak-south-korea-0,Clear Reply,Ambivalent,0.6531103913463034,0.10216953394885374,0.24472007470484286,0,1
+31,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4,Ambivalent,Ambivalent,0.5208076971182789,0.08892360104556242,0.39026870183615875,1,0
+32,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1129,Clear Non-Reply,Ambivalent,0.437307768673185,0.22624109310344026,0.33645113822337475,0,1
+33,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-0,Ambivalent,Ambivalent,0.45393632494847275,0.10913537777152667,0.4369282972800007,1,1
+34,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-0,Ambivalent,Ambivalent,0.4224234487994961,0.16464023299427763,0.4129363182062262,1,1
+35,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5,Ambivalent,Clear Reply,0.3673477924170316,0.14780561218200505,0.48484659540096336,0,0
+36,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,Clear Reply,Clear Reply,0.34498739281815594,0.3040056330902894,0.3510069740915547,1,0
+37,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0,Ambivalent,Ambivalent,0.47482674738218966,0.06352649304657663,0.4616467595712335,1,0
+38,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-lisbon-portugal,Ambivalent,Ambivalent,0.5837020179969575,0.06846586877765419,0.34783211322538826,1,0
+39,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-john-agyekum-kufuor-ghana-accra,Ambivalent,Ambivalent,0.5419225279239508,0.04273492169364877,0.41534255038240037,1,1
+40,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1135,Ambivalent,Ambivalent,0.37591339384768385,0.25952240265285625,0.3645642034994599,1,1
+41,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-ehud-olmert-israel-jerusalem,Ambivalent,Ambivalent,0.5371299025874212,0.07858429460666388,0.3842858028059149,1,1
+42,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0,Ambivalent,Ambivalent,0.48516406589648725,0.05063794409818507,0.46419799000532763,1,0
+43,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1135,Ambivalent,Ambivalent,0.39622734183087027,0.2819260962184412,0.3218465619506886,1,1
+44,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1113,Ambivalent,Clear Reply,0.34450899501520393,0.16634577970005565,0.48914522528474036,0,1
+45,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-lee-myung-bak-south-korea-seoul,Ambivalent,Ambivalent,0.5117001756738467,0.18907235315530163,0.2992274711708517,1,1
+46,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1131,Clear Reply,Ambivalent,0.4871460820310653,0.09813609669023017,0.41471782127870443,0,1
+47,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5,Ambivalent,Clear Reply,0.3727160154679452,0.21585796213782904,0.4114260223942257,0,0
+48,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada,Ambivalent,Clear Reply,0.4245492635045742,0.08100330585717709,0.49444743063824864,0,0
+49,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-junichiro-koizumi-japan,Clear Non-Reply,Clear Reply,0.37487163858779815,0.20930510532181182,0.41582325609039,0,0
+50,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-junichiro-koizumi-japan,Ambivalent,Ambivalent,0.4619906310246645,0.1654174922670671,0.3725918767082685,1,0
+51,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5,Clear Reply,Ambivalent,0.39345995308762444,0.24584188202638682,0.36069816488598877,0,0
+52,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1134,Ambivalent,Clear Reply,0.3873703730696803,0.20187861560700204,0.41075101132331765,0,1
+53,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,Ambivalent,Clear Reply,0.39704679469639464,0.1530445218639415,0.44990868343966395,0,0
+54,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,Clear Reply,Ambivalent,0.4528087575880946,0.26892288773798806,0.27826835467391736,0,0
+55,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4,Ambivalent,Ambivalent,0.4243395164214398,0.17854525350064768,0.39711523007791255,1,0
+56,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5,Clear Non-Reply,Clear Non-Reply,0.27930394698514777,0.4850471646255835,0.23564888838926878,1,0
+57,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,Ambivalent,Ambivalent,0.47461790170398144,0.2667534538859102,0.25862864441010835,1,0
+58,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1122,Clear Reply,Ambivalent,0.44179624086346914,0.16873029919236612,0.38947345994416477,0,1
+59,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5,Ambivalent,Clear Reply,0.3255747046763936,0.15377994239703846,0.5206453529265679,0,0
+60,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1133,Clear Reply,Clear Non-Reply,0.1692956773330429,0.48736770991728523,0.343336612749672,0,1
+61,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hu-jintao-china,Clear Reply,Clear Non-Reply,0.21899155902648268,0.5035231732389273,0.27748526773459004,0,1
+62,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan,Ambivalent,Ambivalent,0.4463879770511368,0.13872018661408822,0.41489183633477494,1,0
+63,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3,Clear Reply,Clear Reply,0.30344962124503877,0.19188761022580958,0.5046627685291516,1,0
+64,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1134,Ambivalent,Ambivalent,0.4338253725769633,0.2934224356014129,0.27275219182162386,1,1
+65,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada,Ambivalent,Clear Reply,0.4300954006751144,0.08649143756332149,0.4834131617615641,0,0
+66,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-strelna-russia,Clear Reply,Clear Reply,0.4034541289834034,0.14830312901141077,0.44824274200518593,1,0
+67,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-pervez-musharraf-pakistan,Clear Reply,Ambivalent,0.4045250447004806,0.21860523128362347,0.3768697240158959,0,0
+68,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5,Ambivalent,Ambivalent,0.45729307848858786,0.13459552614081244,0.40811139537059965,1,0
+69,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4,Clear Reply,Ambivalent,0.4806607157169586,0.12101192734679812,0.3983273569362433,0,0
+70,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-chancellor-angela-merkel-germany-meseberg-germany,Clear Reply,Ambivalent,0.3675847447532899,0.30044111998904044,0.3319741352576696,0,1
+71,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5,Clear Non-Reply,Clear Reply,0.3046453343869727,0.3158384170489072,0.37951624856412003,0,0
+72,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,Clear Non-Reply,Clear Non-Reply,0.30313336843130756,0.3669926678863703,0.32987396368232214,1,0
+73,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5,Clear Reply,Ambivalent,0.432916688039848,0.21562111882631085,0.35146219313384114,0,0
+74,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1134,Ambivalent,Clear Reply,0.36649509314316764,0.15457640478523876,0.47892850207159365,0,1
+75,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4,Ambivalent,Ambivalent,0.45883175050965674,0.1336136187047048,0.40755463078563847,1,0
+76,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-strelna-russia,Clear Reply,Clear Reply,0.41524832674907,0.1505449158098865,0.4342067574410436,1,0
+77,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4,Ambivalent,Ambivalent,0.3919594745525399,0.25251265685235286,0.35552786859510715,1,0
+78,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1124,Ambivalent,Ambivalent,0.5406510243685555,0.146338478289663,0.31301049734178144,1,1
+79,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,Ambivalent,Ambivalent,0.5560051287439545,0.10366156775294924,0.3403333035030962,1,0
+80,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,Clear Reply,Clear Reply,0.34643001778585775,0.163588765653254,0.48998121656088833,1,0
+81,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1132,Ambivalent,Ambivalent,0.42140366189594014,0.19036720579777996,0.38822913230627987,1,1
+82,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0,Ambivalent,Ambivalent,0.5916614572362967,0.10785361845329439,0.3004849243104089,1,0
+83,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-0,Ambivalent,Ambivalent,0.4538334108320388,0.12072214630161077,0.4254444428663504,1,1
+84,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,Clear Non-Reply,Clear Non-Reply,0.27279523194032945,0.42108939796509615,0.30611537009457446,1,0
+85,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-mahmoud-abbas-the-palestinian-authority-1,Ambivalent,Ambivalent,0.4717020590015656,0.1340089052211238,0.3942890357773106,1,1
+86,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-chancellor-angela-merkel-germany-stralsund,Ambivalent,Ambivalent,0.5314030085780146,0.1408606242073793,0.3277363672146061,1,0
+87,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan,Clear Reply,Clear Reply,0.44685001637235755,0.06007709923390521,0.4930728843937372,1,0
+88,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-pervez-musharraf-pakistan,Clear Non-Reply,Clear Reply,0.3133703271653102,0.3145881824503792,0.37204149038431056,0,0
+89,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1157,Clear Reply,Ambivalent,0.5307256820897481,0.06719598709635462,0.4020783308138971,0,1
+90,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3,Clear Reply,Ambivalent,0.42275869787786513,0.16534513107940924,0.4118961710427255,0,0
+91,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1132,Ambivalent,Clear Reply,0.3891048922123584,0.10307936486339594,0.5078157429242456,0,1
+92,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan-camp-david-maryland,Ambivalent,Clear Reply,0.41351447540874997,0.17208727590383932,0.4143982486874107,0,1
+93,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-0,Clear Reply,Ambivalent,0.6166560299296502,0.11303853836786805,0.2703054317024818,0,1
+94,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1135,Clear Non-Reply,Clear Non-Reply,0.0883441477295754,0.8227152303985945,0.08894062187182998,1,1
+95,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,Ambivalent,Clear Reply,0.39045020324677143,0.15051050160415877,0.45903929514906977,0,0
+96,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada,Ambivalent,Ambivalent,0.45768927995447445,0.10540229476642873,0.43690842527909673,1,0
+97,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-sochi,Clear Reply,Ambivalent,0.46143435155708423,0.24251898398163083,0.2960466644612848,0,1
+98,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4,Ambivalent,Ambivalent,0.45077132696977235,0.13706238074961552,0.41216629228061213,1,0
+99,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-toronto,Ambivalent,Clear Non-Reply,0.25132627202459124,0.6044692380388876,0.14420448993652116,0,1
+100,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,Ambivalent,Ambivalent,0.5023101104742757,0.17926463818637373,0.31842525133935057,1,0
+101,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5,Clear Reply,Clear Reply,0.4028460670395224,0.10414715015582637,0.49300678280465116,1,0
+102,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1130,Clear Reply,Ambivalent,0.4579044363697114,0.11681832383989967,0.4252772397903889,0,1
+103,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan-camp-david-maryland,Ambivalent,Ambivalent,0.4145154068106071,0.18783108600515272,0.3976535071842402,1,1
+104,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0,Ambivalent,Ambivalent,0.4738961838243586,0.06405273192265652,0.4620510842529849,1,0
+105,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada-and-president,Ambivalent,Ambivalent,0.5394429199650147,0.17279263060793085,0.28776444942705437,1,1
+106,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4,Ambivalent,Ambivalent,0.44096858422124613,0.16643402471235322,0.39259739106640057,1,0
+107,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1134,Ambivalent,Clear Reply,0.38495262752326403,0.14487770878643433,0.47016966369030166,0,1
+108,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,Clear Non-Reply,Ambivalent,0.45585316244258356,0.29054150149144825,0.2536053360659681,0,0
+109,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4,Ambivalent,Clear Reply,0.4105184804744318,0.15949461378662172,0.42998690573894643,0,0
+110,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-thomas-yayi-boni-benin-cotonou,Ambivalent,Clear Reply,0.4367557217928233,0.04380774914680945,0.5194365290603673,0,1
+111,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3,Ambivalent,Clear Reply,0.37327902813567504,0.1663755296451692,0.4603454422191559,0,0
+112,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5,Ambivalent,Clear Non-Reply,0.2882334221117569,0.42204871762081825,0.2897178602674248,0,0
+113,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan,Clear Reply,Ambivalent,0.44898811917094583,0.12723380778666243,0.42377807304239173,0,0
+114,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,Ambivalent,Clear Reply,0.3156570779194163,0.2104046440252547,0.4739382780553292,0,0
+115,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-david-cameron-the-united-kingdom-london,Ambivalent,Ambivalent,0.6371378302201337,0.048989656275922,0.3138725135039442,1,0
+116,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-0,Ambivalent,Ambivalent,0.6150891172624803,0.10908847286214617,0.27582240987537354,1,1
+117,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4,Clear Reply,Ambivalent,0.4640269488724485,0.12406664431489468,0.4119064068126569,0,0
+118,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4,Ambivalent,Ambivalent,0.4396172827772407,0.15445949420236751,0.40592322302039174,1,0
+119,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,Ambivalent,Clear Reply,0.27786225178215473,0.20808296735688164,0.5140547808609637,0,0
+120,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0,Ambivalent,Ambivalent,0.4849864178061908,0.05197062832955484,0.4630429538642543,1,0
+121,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3,Clear Reply,Ambivalent,0.4062508566693244,0.20231278052638155,0.39143636280429406,0,0
+122,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3,Clear Reply,Clear Reply,0.4297063806128522,0.078960157123019,0.49133346226412883,1,0
+123,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0,Ambivalent,Ambivalent,0.45053906789638476,0.18346159508238988,0.3659993370212254,1,0
+124,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-nuri-al-maliki-iraq,Clear Reply,Ambivalent,0.5410400383324449,0.09104522639447639,0.3679147352730788,0,0
+125,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,Clear Reply,Clear Reply,0.41940728114988646,0.14888118619664129,0.4317115326534722,1,0
+126,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3,Ambivalent,Clear Reply,0.34284849628651204,0.293228337779452,0.363923165934036,0,0
+127,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-ehud-olmert-israel-jerusalem,Ambivalent,Ambivalent,0.4981645152951611,0.1050795598739761,0.39675592483086275,1,1
+128,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5,Ambivalent,Clear Reply,0.31633665214714274,0.2988241181831029,0.38483922966975426,0,0
+129,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-gordon-brown-the-united-kingdom-camp,Ambivalent,Ambivalent,0.5207940688161421,0.06074265678522611,0.41846327439863185,1,1
+130,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-toronto,Ambivalent,Ambivalent,0.42987140380112326,0.31737216829261977,0.2527564279062569,1,1
+131,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan,Ambivalent,Ambivalent,0.5600434815723533,0.12758179906589076,0.3123747193617559,1,0
+132,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3,Ambivalent,Clear Non-Reply,0.3003071827954842,0.3815151874452087,0.3181776297593071,0,0
+133,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,Clear Reply,Ambivalent,0.505847463324926,0.0680945030208671,0.4260580336542068,0,0
+134,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5,Ambivalent,Ambivalent,0.4344289237663063,0.184638939450679,0.3809321367830146,1,0
+135,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1135,Ambivalent,Clear Reply,0.4004064465188091,0.10338610596385055,0.4962074475173404,0,1
+136,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3,Ambivalent,Ambivalent,0.5310053189410786,0.10108359154098766,0.3679110895179336,1,0
+137,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1131,Ambivalent,Ambivalent,0.5709941681164621,0.08878636869344904,0.340219463190089,1,1
+138,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3,Ambivalent,Clear Reply,0.29149298861320017,0.1640683508275286,0.5444386605592713,0,0
+139,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1122,Clear Reply,Ambivalent,0.4429096586321162,0.16544453366118705,0.3916458077066967,0,1
+140,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1131,Ambivalent,Ambivalent,0.48933735784523075,0.08811542778629373,0.4225472143684754,1,1
+141,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-strelna-russia,Clear Reply,Ambivalent,0.46001743340796625,0.11796387679028422,0.4220186898017496,0,0
+142,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4,Ambivalent,Clear Reply,0.3674367215773683,0.18256320731690998,0.4500000711057217,0,0
+143,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1113,Ambivalent,Clear Reply,0.3568567568842995,0.14077095449075824,0.5023722886249422,0,1
+144,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-lee-myung-bak-south-korea-seoul,Clear Reply,Ambivalent,0.4716064051480511,0.25469997857376614,0.2736936162781827,0,1
+145,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,Clear Reply,Clear Non-Reply,0.24029465437081804,0.574653706207847,0.18505163942133504,0,0
+146,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-strelna-russia,Clear Reply,Ambivalent,0.4542037598263321,0.11503053027451429,0.43076570989915364,0,0
+147,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5,Clear Reply,Clear Non-Reply,0.18550371042449987,0.46919671564624693,0.34529957392925326,0,0
+148,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-julia-e-gillard-australia-canberra,Ambivalent,Ambivalent,0.6401978405790288,0.12813596582201503,0.231666193598956,1,1
+149,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada,Ambivalent,Ambivalent,0.5715475092752689,0.14691594468642283,0.28153654603830836,1,0
+150,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-kapolei,Clear Reply,Ambivalent,0.47003632559547104,0.2791623852001214,0.25080128920440764,0,1
+151,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3,Ambivalent,Clear Reply,0.3196386990465911,0.1627611542554794,0.5176001466979295,0,0
+152,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,Ambivalent,Ambivalent,0.47114967595336754,0.0903352899933657,0.43851503405326686,1,0
+153,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,Ambivalent,Ambivalent,0.48400620215823353,0.09357722006305075,0.4224165777787158,1,0
+154,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3,Clear Reply,Clear Non-Reply,0.24768644333846387,0.4099352395636702,0.34237831709786587,0,0
+155,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1133,Ambivalent,Ambivalent,0.5687514036177912,0.1332943603376102,0.2979542360445986,1,1
+156,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-john-w-howard-australia-sydney,Ambivalent,Clear Non-Reply,0.36252208181111617,0.3889931670018565,0.24848475118702737,0,1
+157,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5,Ambivalent,Clear Non-Reply,0.2766413216750188,0.4443868145574102,0.278971863767571,0,0
+158,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-nuri-al-maliki-iraq,Clear Reply,Ambivalent,0.5146235744169635,0.06800451152868187,0.41737191405435453,0,0
+159,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-junichiro-koizumi-japan,Ambivalent,Clear Reply,0.33505264063281404,0.16192432538819607,0.5030230339789898,0,0
+160,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,Ambivalent,Ambivalent,0.525134675265656,0.1327719612011532,0.34209336353319075,1,0
+161,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5,Ambivalent,Clear Reply,0.32419717943324516,0.15562902266308432,0.5201737979036706,0,0
+162,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1132,Ambivalent,Ambivalent,0.4198968344188699,0.18971846625122624,0.390384699329904,1,1
+163,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-cannes,Clear Reply,Ambivalent,0.694876597288529,0.08149571964036156,0.22362768307110945,0,1
+164,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan,Clear Reply,Ambivalent,0.4512933729731991,0.18385885168454968,0.3648477753422513,0,0
+165,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4,Clear Reply,Ambivalent,0.40231127946334666,0.2305316301219347,0.36715709041471867,0,0
+166,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3,Ambivalent,Ambivalent,0.45443338235410563,0.17376516460749294,0.37180145303840134,1,0
+167,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-chancellor-angela-merkel-germany-stralsund,Ambivalent,Clear Non-Reply,0.3022790331037949,0.4615699693053808,0.23615099759082436,0,0
+168,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5,Ambivalent,Clear Non-Reply,0.3281646777301347,0.4188244864814796,0.2530108357883858,0,0
+169,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-sochi,Ambivalent,Ambivalent,0.4976357156445208,0.06393419298096734,0.4384300913745118,1,1
+170,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada,Ambivalent,Ambivalent,0.4534870840398529,0.09651406984823666,0.4499988461119104,1,0
+171,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4,Clear Reply,Ambivalent,0.4056946520665302,0.23192181881073276,0.3623835291227369,0,0
+172,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0,Ambivalent,Ambivalent,0.45241441888573203,0.1795431184610369,0.3680424626532311,1,0
+173,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,Ambivalent,Ambivalent,0.49677545038832693,0.08696184581777953,0.41626270379389346,1,0
+174,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5,Clear Reply,Clear Reply,0.34179910412071846,0.18450807229152127,0.4736928235877603,1,0
+175,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-strelna-russia,Ambivalent,Clear Reply,0.39313063819276917,0.167552574701896,0.43931678710533484,0,0
+176,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1133,Ambivalent,Clear Reply,0.35634628750842656,0.13982248761131125,0.5038312248802622,0,1
+177,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1113,Ambivalent,Ambivalent,0.5446333291023697,0.24439466155528783,0.21097200934234234,1,1
+178,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan-camp-david-maryland,Ambivalent,Ambivalent,0.5159465174969955,0.14577326439997187,0.33828021810303255,1,1
+179,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1131,Ambivalent,Ambivalent,0.450155199751027,0.1949258946243945,0.3549189056245785,1,1
+180,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-thomas-yayi-boni-benin-cotonou,Ambivalent,Clear Reply,0.4301764177940579,0.04670858325168349,0.5231149989542585,0,1
+181,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0,Ambivalent,Ambivalent,0.4600344057033398,0.18262644868326294,0.3573391456133972,1,0
+182,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,Ambivalent,Ambivalent,0.5628555429807568,0.09629668731489428,0.34084776970434894,1,0
+183,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-pervez-musharraf-pakistan,Clear Non-Reply,Clear Non-Reply,0.30132386062532807,0.37060656309208095,0.3280695762825909,1,0
+184,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3,Clear Reply,Clear Reply,0.3415832679397844,0.07024017341389044,0.5881765586463251,1,0
+185,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-pervez-musharraf-pakistan,Ambivalent,Ambivalent,0.4453675428079543,0.15527892694982662,0.399353530242219,1,0
+186,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1135,Clear Non-Reply,Clear Non-Reply,0.04292289336070322,0.9242560434507155,0.032821063188581266,1,1
+187,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-cannes,Ambivalent,Ambivalent,0.5801368479717104,0.04401549236924177,0.3758476596590478,1,1
+188,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1129,Clear Non-Reply,Ambivalent,0.4113357160269305,0.2416756307534158,0.3469886532196538,0,1
+189,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3,Ambivalent,Clear Reply,0.4543576690689591,0.054857169966446705,0.49078516096459424,0,0
+190,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-toomas-ilves-estonia-tallinn,Ambivalent,Clear Reply,0.40559248197508807,0.13129282844295562,0.46311468958195634,0,1
+191,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada-and-president,Clear Reply,Ambivalent,0.5424532544895792,0.17216007600179345,0.28538666950862746,0,1
+192,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3,Ambivalent,Clear Reply,0.3523350118191907,0.29108131034415335,0.3565836778366559,0,0
+193,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-lee-myung-bak-south-korea-seoul,Clear Reply,Ambivalent,0.5058342314463684,0.1815452818991283,0.31262048665450326,0,1
+194,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1134,Ambivalent,Ambivalent,0.4646876439135876,0.2147737761025884,0.320538579983824,1,1
+195,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1130,Ambivalent,Clear Reply,0.41947721192551596,0.13372344918511944,0.4467993388893647,0,1
+196,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5,Ambivalent,Ambivalent,0.48432628766497504,0.16216282262560303,0.35351088970942185,1,0
+197,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3,Ambivalent,Ambivalent,0.4774721904955595,0.06209735464016518,0.4604304548642752,1,0
+198,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5,Clear Reply,Ambivalent,0.4795333798483059,0.11594222672417122,0.40452439342752294,0,0
+199,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-david-cameron-the-united-kingdom-london,Ambivalent,Ambivalent,0.6446028438082846,0.04670892347130391,0.3086882327204114,1,0
+200,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-sochi,Ambivalent,Ambivalent,0.5083804268955633,0.06758785790454407,0.4240317151998925,1,1
+201,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,Ambivalent,Clear Reply,0.35414610643252553,0.1650579002199095,0.48079599334756495,0,0
+202,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan-camp-david-maryland,Ambivalent,Clear Reply,0.3897079861313849,0.19203412189588315,0.418257891972732,0,1
+203,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,Ambivalent,Ambivalent,0.47921303359897965,0.0936999673196761,0.42708699908134434,1,0
+204,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4,Ambivalent,Ambivalent,0.4723622242487928,0.14525423651604646,0.3823835392351607,1,0
+205,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1157,Ambivalent,Ambivalent,0.5293761848290772,0.06546622901110592,0.4051575861598169,1,1
+206,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5,Ambivalent,Clear Non-Reply,0.32548394471231495,0.3443146262158962,0.33020142907178884,0,0
+207,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1132,Ambivalent,Clear Reply,0.3880955228654049,0.16103389451129826,0.4508705826232969,0,1
+208,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,Ambivalent,Ambivalent,0.5765445555701622,0.103558034376355,0.3198974100534829,1,0
+209,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5,Ambivalent,Ambivalent,0.4135463080426025,0.2179655587913462,0.3684881331660512,1,0
+210,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-junichiro-koizumi-japan,Ambivalent,Ambivalent,0.4618963514447767,0.1947257102533535,0.34337793830186986,1,0
+211,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada,Ambivalent,Ambivalent,0.4540517177559222,0.09963004015722877,0.44631824208684906,1,0
+212,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-washington-dc,Ambivalent,Clear Reply,0.32800566174510926,0.22079845804194076,0.4511958802129499,0,1
+213,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1108,Ambivalent,Ambivalent,0.5460424947735115,0.11446922920842797,0.3394882760180605,1,1
+214,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4,Ambivalent,Ambivalent,0.42056347929720217,0.20696335174169692,0.3724731689611009,1,0
+215,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-ehud-olmert-israel-jerusalem,Ambivalent,Ambivalent,0.4937858445534289,0.10705741691385982,0.3991567385327114,1,1
+216,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-chancellor-angela-merkel-germany-stralsund,Ambivalent,Ambivalent,0.5251661697699177,0.1399271310731099,0.3349066991569725,1,0
+217,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-john-w-howard-australia-sydney,Ambivalent,Clear Reply,0.3388259169610377,0.188039403759205,0.4731346792797574,0,1
+218,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3,Ambivalent,Clear Reply,0.43954801782568315,0.08767961271932563,0.47277236945499124,0,0
+219,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference,Clear Reply,Ambivalent,0.5153738956892739,0.11977667489841025,0.3648494294123159,0,1
+220,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3,Ambivalent,Clear Reply,0.4265604294212792,0.08345069262519532,0.4899888779535255,0,0
+221,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-sochi,Clear Reply,Ambivalent,0.47947026804470083,0.2241946761370098,0.29633505581828945,0,1
+222,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-sochi,Ambivalent,Ambivalent,0.47045643484241034,0.2258494013713509,0.3036941637862388,1,1
+223,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-sochi,Clear Reply,Ambivalent,0.4708422375779261,0.060429501769472774,0.468728260652601,0,1
+224,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-washington-dc,Clear Reply,Clear Reply,0.3415975767235343,0.3028560034161841,0.3555464198602815,1,1
+225,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4,Ambivalent,Ambivalent,0.45522422553222364,0.1725022296134248,0.3722735448543515,1,0
+226,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada,Ambivalent,Clear Reply,0.39942219173254323,0.10609990438566688,0.49447790388178986,0,0
+227,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-lee-myung-bak-south-korea-0,Ambivalent,Ambivalent,0.6426170209976729,0.1155380148268967,0.2418449641754304,1,1
+228,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1135,Ambivalent,Ambivalent,0.3986607223045974,0.22637569431030607,0.3749635833850964,1,1
+229,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada,Clear Reply,Ambivalent,0.5671062436221199,0.14239560871093884,0.2904981476669412,0,0
+230,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1130,Ambivalent,Ambivalent,0.4382838240445914,0.12638856850347807,0.43532760745193055,1,1
+231,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference,Ambivalent,Ambivalent,0.49479404223754925,0.13272609480652722,0.37247986295592334,1,1
+232,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4,Ambivalent,Ambivalent,0.5251415477751995,0.12316800004954981,0.3516904521752507,1,0
+233,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,Ambivalent,Clear Reply,0.3831483863223353,0.10393035793615023,0.5129212557415145,0,0
+234,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada,Ambivalent,Ambivalent,0.5701877645095361,0.14696769380401864,0.2828445416864453,1,0
+235,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4,Ambivalent,Ambivalent,0.43088360880704724,0.17327011323214556,0.3958462779608072,1,0
+236,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1135,Clear Reply,Clear Reply,0.37897161819100356,0.10678937865450039,0.514239003154496,1,1
+237,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5,Clear Non-Reply,Clear Reply,0.31638724231953363,0.32610654749811063,0.35750621018235573,0,0
+238,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan,Ambivalent,Ambivalent,0.5483264602852622,0.12812499098916655,0.3235485487255712,1,0
+239,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-nuri-al-maliki-iraq-1,Clear Reply,Ambivalent,0.6065595913853163,0.07335902706935445,0.3200813815453293,0,0
+240,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1135,Clear Non-Reply,Ambivalent,0.3680023595389068,0.28807457661779967,0.34392306384329346,0,1
+241,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,Ambivalent,Ambivalent,0.5179563048442865,0.13249288385243094,0.3495508113032826,1,0
+242,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,Clear Reply,Ambivalent,0.435356051652427,0.14749136921516026,0.41715257913241266,0,0
+243,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-strelna-russia,Ambivalent,Ambivalent,0.42977668864772306,0.15187200338387022,0.41835130796840664,1,0
+244,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-david-cameron-the-united-kingdom-london,Ambivalent,Ambivalent,0.631335601895745,0.047096964388784635,0.3215674337154703,1,0
+245,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,Ambivalent,Clear Reply,0.3776746670768838,0.16044114222057054,0.46188419070254566,0,0
+246,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5,Ambivalent,Clear Reply,0.3445511834970098,0.22943227556631482,0.42601654093667535,0,0
+247,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3,Clear Reply,Clear Reply,0.13695767250795207,0.285126299574159,0.5779160279178889,1,0
+248,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4,Ambivalent,Ambivalent,0.4118443659961131,0.2887728582208826,0.2993827757830044,1,0
+249,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3,Clear Reply,Clear Reply,0.2591647532002489,0.3294141051832218,0.4114211416165292,1,0
+250,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1135,Clear Reply,Clear Reply,0.3655830368674828,0.24617226206046808,0.38824470107204906,1,1
+251,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-strelna-russia,Ambivalent,Clear Reply,0.4152038968059204,0.14505098565862184,0.43974511753545764,0,0
+252,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,Clear Reply,Clear Reply,0.3958980526820652,0.15831896501543513,0.44578298230249974,1,0
+253,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-david-cameron-the-united-kingdom-london,Ambivalent,Ambivalent,0.6696835291306638,0.0690212827414237,0.2612951881279124,1,0
+254,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-chancellor-angela-merkel-germany-stralsund,Ambivalent,Clear Non-Reply,0.24154360551324944,0.5536706893198338,0.20478570516691671,0,0
+255,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-strelna-russia,Clear Reply,Ambivalent,0.5571423126363961,0.09812459543252641,0.3447330919310774,0,0
+256,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-ehud-olmert-israel-jerusalem,Ambivalent,Ambivalent,0.510136694115563,0.09757063734355519,0.39229266854088185,1,1
+257,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4,Clear Reply,Ambivalent,0.5108475571775557,0.07003645583342968,0.41911598698901464,0,0
+258,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-junichiro-koizumi-japan,Clear Non-Reply,Clear Non-Reply,0.29926499881174623,0.43742207915116615,0.2633129220370876,1,0
+259,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4,Clear Reply,Clear Reply,0.3081640273621714,0.11216335529941687,0.5796726173384117,1,0
+260,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-anders-fogh-rasmussen-denmark-crawford,Clear Reply,Clear Non-Reply,0.24270680515120704,0.5292665792907395,0.22802661555805337,0,1
+261,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,Ambivalent,Ambivalent,0.4308909032545846,0.1391884326542267,0.4299206640911886,1,0
+262,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-cannes,Ambivalent,Ambivalent,0.5737868385527162,0.04375361507097004,0.38245954637631374,1,1
+263,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,Clear Non-Reply,Clear Reply,0.33273042420325233,0.3176588527773825,0.3496107230193652,0,0
+264,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-junichiro-koizumi-japan,Clear Non-Reply,Clear Reply,0.34993625750697643,0.16455335678539212,0.48551038570763144,0,0
+265,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1134,Clear Non-Reply,Clear Non-Reply,0.2940533971877601,0.4570094580038126,0.24893714480842719,1,1
+266,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3,Ambivalent,Clear Reply,0.4396254200676546,0.08320934387579537,0.47716523605655,0,0
+267,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-felipe-de-jesus-calderon-hinojosa-mexico,Clear Reply,Ambivalent,0.5338852406593351,0.10826267444963071,0.35785208489103415,0,0
+268,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-nuri-al-maliki-iraq,Clear Reply,Clear Reply,0.43023230906991045,0.13177388190206835,0.43799380902802115,1,0
+269,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-junichiro-koizumi-japan,Ambivalent,Ambivalent,0.4820567970606654,0.178645290809451,0.33929791212988364,1,0
+270,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-4,Ambivalent,Ambivalent,0.508228554945118,0.0704030448474893,0.42136840020739275,1,0
+271,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada,Ambivalent,Clear Reply,0.39845457164188575,0.10579319958114737,0.49575222877696695,0,0
+272,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1115,Ambivalent,Ambivalent,0.5952937439777383,0.15569242644460562,0.24901382957765605,1,1
+273,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1134,Ambivalent,Clear Reply,0.3997768235150304,0.137629278169481,0.4625938983154885,0,1
+274,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-pervez-musharraf-pakistan,Ambivalent,Clear Reply,0.3480124403908683,0.27220634298623814,0.3797812166228936,0,0
+275,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-jakaya-mrisho-kikwete-tanzania-dar-es-salaam,Ambivalent,Clear Reply,0.3816147322762244,0.20258991054797162,0.41579535717580396,0,1
+276,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-0,Ambivalent,Ambivalent,0.4574041099265959,0.11520347637308256,0.4273924137003216,1,1
+277,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-gordon-brown-the-united-kingdom-camp,Clear Non-Reply,Ambivalent,0.5198948868688563,0.06084915905304911,0.4192559540780945,0,1
+278,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1,Ambivalent,Ambivalent,0.47592524745183945,0.11172944108059053,0.41234531146757003,1,1
+279,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan-camp-david-maryland,Ambivalent,Ambivalent,0.5190249288279336,0.1479680749352668,0.3330069962367996,1,1
+280,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1122,Ambivalent,Ambivalent,0.4463024905408459,0.15663958188485777,0.3970579275742963,1,1
+281,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1132,Ambivalent,Clear Reply,0.26440587206035876,0.23515549383993858,0.5004386340997027,0,1
+282,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1132,Clear Reply,Clear Reply,0.2397574006900532,0.22550726526039186,0.5347353340495549,1,1
+283,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-nuri-al-maliki-iraq,Ambivalent,Ambivalent,0.5403463278604458,0.09278486871898203,0.3668688034205722,1,0
+284,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan-camp-david-maryland,Ambivalent,Ambivalent,0.5053922075241252,0.1472805870633562,0.3473272054125186,1,1
+285,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,Clear Non-Reply,Clear Non-Reply,0.3291255777543578,0.3737243131967386,0.29715010904890365,1,0
+286,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0,Ambivalent,Ambivalent,0.45462265053288325,0.18444998286012568,0.36092736660699115,1,0
+287,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1132,Ambivalent,Clear Reply,0.36787500448906935,0.19787563874019795,0.4342493567707328,0,1
+288,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-jakaya-mrisho-kikwete-tanzania-dar-es-salaam,Clear Non-Reply,Clear Reply,0.3760349498200132,0.20555389934478116,0.4184111508352057,0,1
+289,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-port-spain,Ambivalent,Ambivalent,0.5787500072428575,0.07770167382672506,0.34354831893041743,1,1
+290,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3,Clear Reply,Clear Reply,0.31656841404420105,0.1491278589104187,0.5343037270453803,1,0
+291,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5,Clear Reply,Clear Reply,0.40998105560626275,0.17311646163860617,0.4169024827551312,1,0
+292,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-nuri-al-maliki-iraq,Clear Reply,Ambivalent,0.5242175739473847,0.07698532393296403,0.39879710211965147,0,0
+293,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1108,Clear Reply,Ambivalent,0.5382956636480616,0.11852025433111864,0.34318408202081974,0,1
+294,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1132,Ambivalent,Clear Reply,0.3631135895585358,0.21422278982364137,0.4226636206178227,0,1
+295,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1132,Ambivalent,Clear Reply,0.37945681131722975,0.10243790695898324,0.518105281723787,0,1
+296,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-pervez-musharraf-pakistan,Ambivalent,Clear Reply,0.4189536472614665,0.12678546319720668,0.4542608895413268,0,0
+297,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-chancellor-angela-merkel-germany-stralsund,Ambivalent,Clear Non-Reply,0.29810052310937046,0.5268160212402171,0.17508345565041242,0,0
+298,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1135,Clear Reply,Ambivalent,0.38207620501277945,0.2785395769785505,0.3393842180086702,0,1
+299,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,Clear Reply,Clear Reply,0.2596696622745668,0.1687452481842467,0.5715850895411866,1,0
+300,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1134,Clear Non-Reply,Clear Non-Reply,0.3115081036772862,0.4007576895608307,0.2877342067618831,1,1
+301,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1131,Ambivalent,Clear Reply,0.41183316815171267,0.0956797685261323,0.4924870633221551,0,1
+302,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-nuri-al-maliki-iraq,Ambivalent,Clear Reply,0.3958454765552937,0.11871726435349597,0.4854372590912102,0,0
+303,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-3,Ambivalent,Clear Reply,0.4654294587388525,0.06323098024971943,0.47133956101142815,0,0
+304,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,Ambivalent,Clear Reply,0.4766692220567976,0.043564888377461995,0.4797658895657405,0,0
+305,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-strelna-russia,Clear Reply,Ambivalent,0.4188891275496006,0.1667149333000599,0.41439593915033934,0,0
+306,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-5,Ambivalent,Clear Reply,0.451604478748713,0.09646392729367734,0.45193159395760957,0,0
+307,https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,Clear Reply,Clear Reply,0.31693464504953117,0.32694747397516905,0.3561178809752997,1,0

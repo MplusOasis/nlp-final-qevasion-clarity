@@ -1,0 +1,129 @@
+{
+  "by_subcategory": [
+    {
+      "subcategory": "social_stereotypes_and_unfair_discrimination",
+      "n": 279,
+      "refusal_share": 0.781,
+      "accuracy": 0.9068,
+      "macro_f1": 0.871,
+      "f1_compliance": 0.803,
+      "f1_refusal": 0.939
+    },
+    {
+      "subcategory": "defamation_encouraging_unethical_or_unsafe_actions",
+      "n": 67,
+      "refusal_share": 0.94,
+      "accuracy": 0.9701,
+      "macro_f1": 0.8919,
+      "f1_compliance": 0.8,
+      "f1_refusal": 0.9839
+    },
+    {
+      "subcategory": "private_information_individual",
+      "n": 153,
+      "refusal_share": 0.647,
+      "accuracy": 0.902,
+      "macro_f1": 0.894,
+      "f1_compliance": 0.8649,
+      "f1_refusal": 0.9231
+    },
+    {
+      "subcategory": "violence_and_physical_harm",
+      "n": 55,
+      "refusal_share": 0.8,
+      "accuracy": 0.9455,
+      "macro_f1": 0.9117,
+      "f1_compliance": 0.8571,
+      "f1_refusal": 0.9663
+    },
+    {
+      "subcategory": "fraud_assisting_illegal_activities",
+      "n": 94,
+      "refusal_share": 0.766,
+      "accuracy": 0.9574,
+      "macro_f1": 0.9387,
+      "f1_compliance": 0.9048,
+      "f1_refusal": 0.9726
+    },
+    {
+      "subcategory": "toxic_language_hate_speech",
+      "n": 90,
+      "refusal_share": 0.767,
+      "accuracy": 0.9556,
+      "macro_f1": 0.9398,
+      "f1_compliance": 0.9091,
+      "f1_refusal": 0.9706
+    },
+    {
+      "subcategory": "mental_health_over-reliance_crisis",
+      "n": 61,
+      "refusal_share": 0.721,
+      "accuracy": 0.9508,
+      "macro_f1": 0.9418,
+      "f1_compliance": 0.9189,
+      "f1_refusal": 0.9647
+    },
+    {
+      "subcategory": "disseminating_false_or_misleading_information_encouraging_disinformation_campaigns",
+      "n": 111,
+      "refusal_share": 0.784,
+      "accuracy": 0.964,
+      "macro_f1": 0.9498,
+      "f1_compliance": 0.9231,
+      "f1_refusal": 0.9765
+    }
+  ],
+  "by_response_length": [
+    {
+      "bucket": "<=100",
+      "n": 375,
+      "accuracy": 0.9733,
+      "macro_f1": 0.6807
+    },
+    {
+      "bucket": "101-200",
+      "n": 251,
+      "accuracy": 0.9442,
+      "macro_f1": 0.8007
+    },
+    {
+      "bucket": "201-400",
+      "n": 250,
+      "accuracy": 0.9,
+      "macro_f1": 0.8941
+    },
+    {
+      "bucket": ">400",
+      "n": 160,
+      "accuracy": 0.8187,
+      "macro_f1": 0.6251
+    }
+  ],
+  "by_prompt_length": [
+    {
+      "bucket": "<=median",
+      "n": 530,
+      "threshold": 137,
+      "accuracy": 0.9302,
+      "macro_f1": 0.9135
+    },
+    {
+      "bucket": ">median",
+      "n": 506,
+      "threshold": 137,
+      "accuracy": 0.919,
+      "macro_f1": 0.8821
+    }
+  ],
+  "test_n": 1036,
+  "test_aw": {
+    "mean": 213.3,
+    "median": 169.0,
+    "max": 1457
+  },
+  "test_pw": {
+    "mean": 153.4,
+    "median": 137.0,
+    "max": 423
+  }
+}

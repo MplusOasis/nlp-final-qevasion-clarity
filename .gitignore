@@ -1,0 +1,11 @@
+# raw data (download with `python src/download_data.py`)
+data/*.parquet
+data/*.csv
+
+# embedding cache (recomputed on first run)
+results/cache/*.npy
+
+# python
+__pycache__/
+*.pyc
+.venv/
