@@ -38,6 +38,7 @@ TF-IDF 模型分类别 F1：明确回答 0.2727、模糊回答 0.6667、明确�
 ```
 src/
   common.py                    数据读取、指标计算、绘图公共函数
+  adapters.py                  text_a / text_b / label 字段适配器
   download_data.py             下载 QEvasion 与 WildGuardMix 子集
   run_qevasion_baselines.py    多数类基线 + TF-IDF 选参与测试
   run_embedding_baseline.py    MiniLM 句向量 + 逻辑回归
